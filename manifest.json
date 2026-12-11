@@ -1,0 +1,33 @@
+{
+  "id": "./",
+  "name": "مكتبة النور العامة",
+  "short_name": "مكتبة النور",
+  "description": "نظام إدارة مكتبة عامة: الفهرس والكتب والأدوات والأعضاء والإعارة والجرد، مع البحث التلقائي بالـ ISBN وطباعة ملصقات الباركود وQR.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f2f5f4",
+  "theme_color": "#0f5e57",
+  "categories": [
+    "books",
+    "education",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
